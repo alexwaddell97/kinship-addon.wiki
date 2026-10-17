@@ -13,7 +13,8 @@ Kinship has a lot of options, so Settings has a search box. Type what you're aft
 - **Target bar:** show it, hide it in combat, show players without a profile, lock or reset its position.
 - **Automation:** rules that change your status, profile or war stance when something happens (see below).
 - **Nameplates:** roleplay names, titles, OOC players, combat, relationship colours.
-- **Effects:** the effects bar, effects in tooltips, wounds after a PvP death, and who can offer you effects.
+- **Effects:** the effects bar, effects in tooltips, wounds after a PvP death, rest speeding healing, and who can offer you effects.
+- **Effects that come on their own:** Drunk, Soaked, Bandaged, Hungry, Exhausted and Well rested, each with its own switch.
 - **Warfront:** battle cards, battles in your Chronicle, remembering enemies, rival lines in tooltips, the card beside the PvP window, Parley narration.
 - **Letters:** only accept letters from your Kin.
 - **Relationships:** the built-in kinds, and making your own.

@@ -13,9 +13,19 @@ Find them on the **Persona** page, **Effects** tab, or with `/kin effects`.
 
 Some wounds heal in stages. When **Bleeding** ends you're **Wounded**, and **Wounded** gives way to **Healing**.
 
-While you're resting at an inn or in a city (the places where rested XP builds), wounds and **Exhausted** pass twice as fast. Hover one to see whether it's going faster. Rest for half an hour, with no exhaustion left, and you're **Well rested** (at most every six hours).
+While you're resting at an inn or in a city (the places where rested XP builds), wounds, **Exhausted** and **Soaked** pass twice as fast. Hover one to see whether it's going faster. Switch it off with **Rest speeds healing** in **Settings > Effects**.
 
-Both can be switched off in **Settings > Effects**: **Rest speeds healing**, and **Effects that come on their own** for Well rested and any effect Kinship gives you by itself.
+## Effects that come on their own
+A few light effects come from what happens in the game. Each one's toast has **Not now** to take it straight off again.
+
+- **Drunk:** when the game says you feel tipsy, drunk or smashed. It goes when the game says you're sober.
+- **Soaked:** sometimes, after a good while swimming, as you climb out.
+- **Bandaged:** a real bandage on a character with a wound. Your wounds heal in half the time from there.
+- **Hungry:** sometimes, after three hours of play without eating. Real food clears it.
+- **Exhausted:** sometimes, after four hours of play without resting. Rest clears it.
+- **Well rested:** after half an hour's rest, with no exhaustion left (at most every six hours).
+
+Only time you're playing counts, never time logged out, and nothing that would get in the way of your roleplay comes on its own. **Settings > Effects that come on their own** has a main switch and one for each effect.
 
 ## Taking one on
 On the right of the Effects tab, pick an effect, choose how long it lasts (10 minutes up to a week, or ongoing) and add a note if you like. Then **Take it on** yourself, or **Offer it** to your target.
