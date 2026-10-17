@@ -1,0 +1,42 @@
+# Chat, names and the target bar
+
+![Tooltips](https://raw.githubusercontent.com/alexwaddell97/kinship-addon/main/.github/images/08-tooltip.jpg)
+
+## Chat
+In **Settings > Roleplay chat**:
+- **Roleplay names:** profile names in gold, with the character name after them.
+- **Colour emotes and speech:** "quotes" inside emotes in the say colour, and \*actions\* inside speech in the emote colour.
+- **Dim (( out of character )):** greys out text in double brackets.
+- **NPC speech:** speak as someone else with an emote like `/e || Guard says: Halt!`. With no "says:", it's plain narration.
+
+These work in say, yell, emote, party, raid, guild and whispers. Emotes that start with "'s" or "," attach to your name.
+
+### Profile links
+Type `[Kinship: Name]` in chat and Kinship users see a link they can hover for a card, or click to open the profile. Everyone else sees plain text. The target bar's **Link profile in chat** does it for you.
+
+### Languages
+A small switcher on the chat box shows the language you're speaking: click to cycle, right-click to pick. **Keep my language** remembers it through loading screens.
+
+## Tooltips
+Hover a roleplayer to see their roleplay name, house, status, war stance, boundaries, relationship to you, effects, and what they're up to right now.
+
+## Nameplates
+**Settings > Nameplates** shows roleplay names above friendly players, with their title and a status dot. You can hide out-of-character players, hide names in combat, and ring the dot in the colour of your relationship. Names step aside in dungeons and raids.
+
+## Unit frames and window titles
+Your roleplay name can replace your character name on your player frame, and theirs on your target and focus frames (**Settings > Unit frames**), and in window titles like the character screen (**Settings > Character sheet**).
+
+## The character sheet
+A **Roleplay** tab on your character sheet with your status, what you're doing right now, glances, effects, war stance and boundaries, and your roleplay items on the gear slots. Inspecting someone shows theirs.
+
+## The target bar
+A bar above your target with their roleplay name, status, epithet, stance and relationship, plus their glances and effects. Its buttons:
+- **View profile**, **Write a letter**, **Relationship**
+- **Lay an effect**, **Roll dice**, **Give an item**
+- **Play their theme**, **Link profile in chat**
+- **Ignore profile**
+
+Drag it where you like. `/kin bar` shows or hides it, and **Settings > Target bar** has the rest.
+
+## Finding roleplayers on the map
+The **Find roleplayers** button on the world map asks nearby Kinship users in the zone where they are. They appear as dots coloured by status for a few minutes; click one for their profile. Right-click the button for privacy settings: share your location, or not while you're out of character or flagged for PvP. It doesn't work inside instances.

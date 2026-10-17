@@ -1,0 +1,1 @@
+[Download](https://github.com/alexwaddell97/kinship-addon/releases/latest) · [Report a bug](https://github.com/alexwaddell97/kinship-addon/issues/new?template=bug_report.yml) · [Suggest an idea](https://github.com/alexwaddell97/kinship-addon/issues/new?template=idea.yml) · [Support Kinship on Ko-fi](https://ko-fi.com/vaxorus)
