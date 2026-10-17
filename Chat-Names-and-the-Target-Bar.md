@@ -21,7 +21,7 @@ A small switcher on the chat box shows the language you're speaking: click to cy
 Hover a roleplayer to see their roleplay name, house, status, war stance, boundaries, relationship to you, effects, and what they're up to right now.
 
 ## Nameplates
-**Settings > Nameplates** shows roleplay names above friendly players, with their title and a status dot. Their character's name stays under it as "(Name)" in a softer grey, so you always know who to whisper. Your Kin get a small mark after their name, and so do your rivals, in your relationship's or standing's colour; rivals are marked on enemy players' plates too, even in combat. Friendly player plates are off in the game by default: turn them on with Ctrl+Shift+V or in the game's Interface options.
+**Settings > Nameplates** shows roleplay names above friendly players, with any title ("Lord") as part of the name, their epithet ("the Wandering Blade") in small letters under it, and a status dot. Their character's name stays under it as "(Name)" in a softer grey, so you always know who to whisper. Your Kin get a small mark after their name, and so do your rivals, in your relationship's or standing's colour; rivals are marked on enemy players' plates too, even in combat. Friendly player plates are off in the game by default: turn them on with Ctrl+Shift+V or in the game's Interface options.
 
 What the marks mean:
 - **Dot before the name:** green for in character, gold for looking for RP, grey for out of character. Its ring takes your relationship's colour if **Colour by relationship** is on.
