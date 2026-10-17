@@ -21,6 +21,15 @@ Posted letters are marked **Posted**. If the post turns one back (a misspelt nam
 
 Game mail holds less than a Kinship letter, so a long letter goes as a few mails, "Sealed letter (1/3)" and so on. Kinship joins them back into one letter when they arrive. Clear anything you've put on the Send Mail tab (an item, money or COD) before posting, so it doesn't go with your letter.
 
+## Enclosing things
+**Enclose...** on the writing sheet tucks Kinship items from your bags into the letter, up to three kinds. They leave your bags when you seal it and travel with it, and go into their bags when they break the seal (or with **Take them**, if their bags were full). Right-click an item on the sheet to take it out again. Burn a letter that was never posted and its items come back to you.
+
+Items carrying writing (a document) are too much for the post: hand those over with **Give** instead.
+
+You can also send **real gold and game items**: put them on the game's Send Mail tab before pressing **Post them**, and they go with your letter (with the oldest one, if several are waiting). The Kinship letters card tells you which letter they'll go with. They arrive as ordinary mail attachments, and the letter mentions them. Kinship letters can't be sent cash on delivery.
+
+Anyone without Kinship sees an **Enclosed:** line under the signature, and a short line of code that carries the items' details for Kinship.
+
 ## Receiving one
 Kinship letters in your mailbox wear the Kinship seal. Open one and it appears on Kinship paper, sealed with the sender's wax and crest: **Break the seal** to read it. Kinship also keeps it on your Letters page, joining any parts together, adds it to your Chronicle and tells you **A letter has arrived**.
 
