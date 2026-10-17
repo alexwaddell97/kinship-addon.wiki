@@ -15,10 +15,19 @@ Design the things your character carries: keepsakes, potions, writs, trinkets.
 Then **Make** as many as you like and **Put in bags**. Deleting a design leaves the copies you've already made.
 
 ## Your bags
-Thirty slots, with stacks up to 99. Drag to move, right-click to use, shift-click to split a stack. Select an item to **Use**, **Give**, **Stash** or **Wear** it, or **Destroy** it.
+Thirty slots, with stacks up to 99. Drag to move, right-click to use, shift-click to split a stack (or, while you're typing in chat, to link it). Select an item to **Use**, **Give**, **Stash** or **Wear** it, or **Destroy** it.
 
 ## Giving and trading
 Target someone and press **Give an item** on the target bar, or select the item and press **Give**. They get a card to **Accept** or **Decline**, and the item leaves your bags once they accept. Any document it carries goes with it. Turn offers off with **Accept item offers** in **Settings > Items & stashes**.
+
+### In the trade window
+Trade with another Kinship player the usual way and a **Kinship items** card opens beside the trade window, with three slots for each of you. Right-click a Kinship item in your bags to put one in (shift for the whole stack), and click it in the card to take it back. You see what they've put in on their side. Nothing moves until the trade goes through: then each side's items go across along with the gold and goods. Cancel the trade and everything stays where it was.
+
+## Linking items in chat
+While typing in chat, shift-click a Kinship item in your bags, the satchel or the Workshop, the same as a real item. Kinship users see a link in the item's quality colour: hover it to see the item, click to pin it, shift-click to pass it on. Everyone else reads `[Kinship item: Name]`. The first time you hover someone's link, Kinship asks their client for the item's details, so they need to be online.
+
+## The vault
+Talk to a banker and your **Kinship vault** opens beside the bank: thirty more slots for things you don't need to carry. Right-click an item in your Kinship bags to put the stack in, and click one in the vault to take it back out. Each character has their own vault, and it only opens at a bank.
 
 ## Stashes
 Leave items out in the world for someone else to find. **Stash it** makes a new stash where you stand, or adds to one of yours nearby. Mark it **Hidden** and it only turns up for someone searching right on top of it.

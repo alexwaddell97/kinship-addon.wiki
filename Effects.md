@@ -13,6 +13,8 @@ Find them on the **Persona** page, **Effects** tab, or with `/kin effects`.
 
 Some wounds heal in stages. When **Bleeding** ends you're **Wounded**, and **Wounded** gives way to **Healing**.
 
+Wounds heal twice as fast while you're resting at an inn or in a city, the places where rested XP builds. Hover a wound to see whether it's mending faster.
+
 ## Taking one on
 On the right of the Effects tab, pick an effect, choose how long it lasts (10 minutes up to a week, or ongoing) and add a note if you like. Then **Take it on** yourself, or **Offer it** to your target.
 

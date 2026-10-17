@@ -18,6 +18,8 @@ Enemy players you target or mouse over are noted as **Sighted**. Duels and honou
 
 If you fall to an enemy, Kinship asks whether it was them, so it can record the defeat. Battles can also go in your [Chronicle](Chronicle-and-Gatherings). Your Warfront records stay on your computer.
 
+Open the game's PvP window and a **Warfront** card sits beside it, with your record (victories : defeats) and the rivals you last clashed with. Click a rival to open them in the Warfront. Switch it off with **Beside the PvP window** in **Settings > Warfront**.
+
 ## Parley
 A wheel of the game's own emotes that the other faction can see, so you can get a point across in a fight: **Challenge**, **Battle cry**, **Taunt**, **Retreat**, **Yield**, **Mercy**, **Salute** and **Parley**.
 

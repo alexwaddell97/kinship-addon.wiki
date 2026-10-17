@@ -12,7 +12,7 @@ In **Settings > Roleplay chat**:
 These work in say, yell, emote, party, raid, guild and whispers. Emotes that start with "'s" or "," attach to your name.
 
 ### Profile links
-Type `[Kinship: Name]` in chat and Kinship users see a link they can hover for a card, or click to open the profile. Everyone else sees plain text. The target bar's **Link profile in chat** does it for you.
+Type `[Kinship: Name]` in chat and Kinship users see a link they can hover for a card, or click to open the profile. Everyone else sees plain text. The target bar's **Link profile in chat** does it for you. Kinship items can be linked too: see [Items](Items-Stashes-and-the-Satchel#linking-items-in-chat).
 
 ### Languages
 A small switcher on the chat box shows the language you're speaking: click to cycle, right-click to pick. **Keep my language** remembers it through loading screens.
@@ -25,6 +25,9 @@ Hover a roleplayer to see their roleplay name, house, status, war stance, bounda
 
 ## Unit frames and window titles
 Your roleplay name can replace your character name on your player frame, and theirs on your target and focus frames (**Settings > Unit frames**), and in window titles like the character screen (**Settings > Character sheet**).
+
+## Friends, guild and who
+Your friends list, the guild roster and `/who` show a roleplay name beside the character name once that player's profile has arrived. On the friends list it's at the start of the line under the name. Friends and guildmates who are online are asked for their profile a few at a time. Switch it off in **Settings > People lists**.
 
 ## The character sheet
 A **Roleplay** tab on your character sheet with your status, what you're doing right now, glances, effects, war stance and boundaries, and your roleplay items on the gear slots. Inspecting someone shows theirs.
