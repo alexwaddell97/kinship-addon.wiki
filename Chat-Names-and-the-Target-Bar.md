@@ -28,7 +28,7 @@ What the marks mean:
 - **Kin mark** (a round spell icon): someone on your Kin list. The ring is your bond's colour, such as friend or family.
 - **Rival mark** (a sword): someone in your Warfront rivals. The ring is your standing: Respect, Rival, Grudge or Nemesis.
 
-**Show my own nameplate** puts your roleplay name over the game's personal nameplate (the bars under your character). `/kin plates` shows sample plates with this key, and `/kin plates live` tries them on real players around you for three minutes, with made-up names only you can see. You can hide out-of-character players, hide names in combat, and ring the dot in the colour of your relationship. Names step aside in dungeons and raids.
+`/kin plates` shows sample plates with this key, and `/kin plates live` tries them on real players around you for three minutes, with made-up names only you can see. You can hide out-of-character players, hide names in combat, and ring the dot in the colour of your relationship. Names step aside in dungeons and raids.
 
 ## Unit frames and window titles
 Your roleplay name can replace your character name on your player frame, and theirs on your target and focus frames (**Settings > Unit frames**), and in window titles like the character screen (**Settings > Character sheet**).
