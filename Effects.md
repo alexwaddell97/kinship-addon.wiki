@@ -13,7 +13,9 @@ Find them on the **Persona** page, **Effects** tab, or with `/kin effects`.
 
 Some wounds heal in stages. When **Bleeding** ends you're **Wounded**, and **Wounded** gives way to **Healing**.
 
-Wounds heal twice as fast while you're resting at an inn or in a city, the places where rested XP builds. Hover a wound to see whether it's mending faster.
+While you're resting at an inn or in a city (the places where rested XP builds), wounds and **Exhausted** pass twice as fast. Hover one to see whether it's going faster. Rest for half an hour, with no exhaustion left, and you're **Well rested** (at most every six hours).
+
+Both can be switched off in **Settings > Effects**: **Rest speeds healing**, and **Effects that come on their own** for Well rested and any effect Kinship gives you by itself.
 
 ## Taking one on
 On the right of the Effects tab, pick an effect, choose how long it lasts (10 minutes up to a week, or ongoing) and add a note if you like. Then **Take it on** yourself, or **Offer it** to your target.
