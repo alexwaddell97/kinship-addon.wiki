@@ -21,7 +21,7 @@ A small switcher on the chat box shows the language you're speaking: click to cy
 Hover a roleplayer to see their roleplay name, house, status, war stance, boundaries, relationship to you, effects, and what they're up to right now.
 
 ## Nameplates
-**Settings > Nameplates** shows roleplay names above friendly players, with their title and a status dot. You can hide out-of-character players, hide names in combat, and ring the dot in the colour of your relationship. Names step aside in dungeons and raids.
+**Settings > Nameplates** shows roleplay names above friendly players, with their title and a status dot. Their character's name stays under it as "(Name)" in a softer grey, so you always know who to whisper. Your Kin get a small mark after their name, and so do your rivals, in your relationship's or standing's colour; rivals are marked on enemy players' plates too, even in combat. Friendly player plates are off in the game by default: turn them on with Ctrl+Shift+V or in the game's Interface options. You can hide out-of-character players, hide names in combat, and ring the dot in the colour of your relationship. Names step aside in dungeons and raids.
 
 ## Unit frames and window titles
 Your roleplay name can replace your character name on your player frame, and theirs on your target and focus frames (**Settings > Unit frames**), and in window titles like the character screen (**Settings > Character sheet**).
