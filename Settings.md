@@ -28,7 +28,7 @@ Kinship has a lot of options, so Settings has a search box. Type what you're aft
 - **People lists:** roleplay names in your friends list, the guild roster and /who.
 - **Find roleplayers on the map:** sharing your location.
 - **Extended features:** switch items, documents, effects and quests on or off. Switching off takes effect at once; switching on needs a reload.
-- **General:** the status button, the minimap button, the game menu (Esc) button, key bindings, backups, and Total RP 3 options.
+- **General:** the status button, the minimap button, key bindings, backups, and Total RP 3 options.
 
 While you [keep both with Total RP 3](Using-Kinship-with-Total-RP-3), the cards for things Total RP 3 handles are hidden.
 

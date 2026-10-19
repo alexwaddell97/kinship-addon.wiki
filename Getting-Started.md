@@ -6,7 +6,7 @@
 3. Start the game (or restart it fully if it was running: a `/reload` doesn't pick up new files).
 
 ## Opening your journal
-Type `/kin`, click the Kinship minimap button or the **Kinship** button in the game menu (Esc), or set a key under **Key Bindings > AddOns > Kinship RP**.
+Type `/kin`, click the Kinship minimap button, or set a key under **Key Bindings > AddOns > Kinship RP**.
 
 The journal's pages are in four groups down the left:
 - **You:** Profile, Persona, Companions
